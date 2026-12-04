@@ -1,24 +1,14 @@
-## Hi there 👋 I'm Kororu.
+# Kororu
 
-Major portion of recent code was **generated** by AI assistant as *gpt-o3-mini*, and trying to perform real-motivating projects using those tools!
+한국어 문헌과 말뭉치를 연구하고, 자료를 찾고 분석하는 도구를 만듭니다.
 
-| **Status**    | **Project**                                               | **Main Language**   | **Env**            | **Materials** | **Other**   |
-|---------------|-----------------------------------------------------------|---------------------|--------------------|---------------|----------------------|
-| **Aside**     | DMHSS: Discreet Mental Health Support System                                                     | Python + Cuda       | –                  | –             | –                    |
-| **In progress**      | CLEAR: Clustering and Stock Impact-based News Recommendation System                                                     | Python + Cuda       | –                  | –             | –                    |
-| **In progress** | KoDict: Embed-clusters based Korean dictionary          | Python + Cuda       | –                  | –             | –                    |
-| **In progress** | FESTA: From Earth to the Stars, Thanks to AI                   | Python + Cuda       | –                  | –             | –                    |
-| **In progress** | MemGPT: Snapshot of ideas from various chats        | JavaScript          | Chrome Extension                  | –             | –                    |
-| **In progress** | PlatePal (Dinner Recommendation Application)        | Swift          | iOS                  | –             | –                    |
-| **Not Started** | CityBall: roll the giant ball throughout the whole city  | Swift               | iOS                  | –             | –                    |
-| **In progress** | SeOCR: Old Korean OCR model                             | Python              | –                  | –             | –                    |
-| **In progress** | ViScan Turbo: Web-based bookscan system                       | Python              | –                  | –             | –                    |
-| **V1.0.2**    | SCOUT - Smart Crawler Online Utility Tool        | JavaScript                   | Chrome Extension                  | –             | –                    |
-| **In progress**   | PyNote: PyTorch – Jupyter Notebook transform                      | Python              | –                  | –             | –                    |
-| **Testing**   | getPaper / getPaper_kor                                 | Python              | –                  | –             | –                    |
-| **Testing** | DailyAI / DailyAI_Scholar                                | Python              | –                  | –             | –                    |
-| **Not Started** | PaBERT: VAE-based paper conversion system                   | Python + Cuda              | –                  | –             | –                    |
-| **Blueprint** | PaPal: Chatbot to find proper paper to research            | Python + Cuda             | –                  | –             | –                    |
-| **Blueprint** | AI Pianist: Music teacher to mimic the parents            | Python              | –                  | –             | –                    |
+## 공개 프로젝트
 
----
+- [CorpusViewer](https://github.com/Kororu-lab/CorpusViewer) · Windows용 말뭉치 색인·검색 앱.
+- [korean-no-slop](https://github.com/Kororu-lab/korean-no-slop) · 한국어 글, UI, 슬라이드의 작성·편집 지침과 평가 예시.
+
+## 연구 결과 (읽기 전용)
+
+- [YoutubeExtractor](https://github.com/Kororu-lab/YoutubeExtractor/blob/main/docs/COLLECTION_ASSESSMENT.md) · 표제어 20개에서 수집 기준을 통과한 한국어 음성 구간 1,126건과 표제어별 수집 편차를 기록했습니다.
+- [korean_dict](https://github.com/Kororu-lab/korean_dict/tree/main/results) · 문맥 벡터로 한국어 단어의 의미를 구분한 실험 예문과 분류가 어려웠던 조건을 기록했습니다.
+- [CLEAR](https://github.com/Kororu-lab/CLEAR/blob/main/CLEAR_demo.ipynb) · 금융 뉴스 군집화와 주가 영향 예측을 실행한 노트북에 평가 수치를 남겼습니다.
